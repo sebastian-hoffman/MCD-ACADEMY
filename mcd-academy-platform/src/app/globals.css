@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  /* Dark surface system (Stitch) */
+  --surface: #031427;
+  --surface-container: #102034;
+  --surface-container-low: #0b1c30;
+  --surface-container-lowest: #000f21;
+  --surface-container-high: #1b2b3f;
+  --surface-container-highest: #26364a;
+  --surface-bright: #2a3a4f;
+  --surface-dim: #031427;
+  --surface-variant: #26364a;
+
+  /* Text */
+  --on-surface: #d3e4fe;
+  --on-surface-variant: #c5c6cd;
+  --outline: #8f9097;
+  --outline-variant: #44474d;
+
+  /* Brand / accent — naranja MCD */
+  --secondary: #F7901F;
+  --secondary-dim: #e07810;
+  --secondary-container: #c45e00;
+  --on-secondary: #ffffff;
+  --secondary-glow: rgba(247,144,31,0.25);
+
+  /* Primary (azul info) */
+  --primary: #b9c7e4;
+  --primary-container: #0a192f;
+  --on-primary: #233148;
+
+  /* Tertiary (dorado) */
+  --tertiary: #e7bf99;
+
+  /* State */
+  --ok: #10b981;
+  --error: #ffb4ab;
+
+  /* Legacy aliases para no romper componentes existentes */
+  --paper: var(--surface);
+  --paper-deep: var(--surface-container);
+  --bg-header: var(--surface);
+  --ink-strong: var(--on-surface);
+  --ink-soft: var(--on-surface-variant);
+  --line: rgba(255,255,255,0.08);
+  --line-strong: rgba(255,255,255,0.2);
+  --cta: var(--secondary);
+  --cta-dark: var(--secondary-dim);
+  --accent: var(--secondary);
+  --shadow: rgba(0,0,0,0.4);
+}
+
+@theme inline {
+  --color-background: var(--surface);
+  --color-foreground: var(--on-surface);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-display);
+  --font-display: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--font-body), Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.font-display {
+  font-family: var(--font-display), Arial, sans-serif;
+}
+
+/* Glass card — componente reutilizable */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
+.glass-card:hover {
+  border-color: rgba(247, 144, 31, 0.4);
+  box-shadow: 0 0 20px rgba(247, 144, 31, 0.12);
+}

@@ -1,0 +1,13 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#155e75"/>
+      <stop offset="100%" stop-color="#0ea5a5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g)"/>
+  <rect x="70" y="130" width="260" height="340" rx="18" fill="#ffffff22"/>
+  <rect x="360" y="210" width="220" height="260" rx="18" fill="#ffffff1a"/>
+  <text x="80" y="560" fill="#ffffff" font-size="62" font-family="Arial, sans-serif" font-weight="700">Educacion financiera</text>
+  <text x="80" y="620" fill="#e3fffb" font-size="32" font-family="Arial, sans-serif">Decidir con informacion</text>
+</svg>

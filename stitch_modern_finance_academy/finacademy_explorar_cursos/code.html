@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FinAcademy | Inversiones y Trading</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Hanken+Grotesk:wght@400;600&amp;family=JetBrains+Mono&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#d3e4fe",
+                      "on-secondary": "#003824",
+                      "secondary-fixed-dim": "#4edea3",
+                      "tertiary-fixed-dim": "#e7bf99",
+                      "surface-container-lowest": "#000f21",
+                      "on-background": "#d3e4fe",
+                      "surface-tint": "#b9c7e4",
+                      "surface-container": "#102034",
+                      "on-secondary-fixed-variant": "#005236",
+                      "secondary-fixed": "#6ffbbe",
+                      "background": "#031427",
+                      "inverse-surface": "#d3e4fe",
+                      "outline-variant": "#44474d",
+                      "on-secondary-fixed": "#002113",
+                      "on-primary-fixed": "#0d1c32",
+                      "on-primary": "#233148",
+                      "tertiary-container": "#281400",
+                      "surface": "#031427",
+                      "inverse-on-surface": "#213145",
+                      "error": "#ffb4ab",
+                      "inverse-primary": "#515f78",
+                      "on-tertiary": "#432b10",
+                      "error-container": "#93000a",
+                      "primary-fixed": "#d6e3ff",
+                      "surface-variant": "#26364a",
+                      "outline": "#8f9097",
+                      "primary-fixed-dim": "#b9c7e4",
+                      "secondary-container": "#00a572",
+                      "on-secondary-container": "#00311f",
+                      "tertiary-fixed": "#ffdcbd",
+                      "surface-container-high": "#1b2b3f",
+                      "surface-dim": "#031427",
+                      "surface-bright": "#2a3a4f",
+                      "primary-container": "#0a192f",
+                      "on-tertiary-container": "#9d7b5a",
+                      "on-error-container": "#ffdad6",
+                      "on-tertiary-fixed": "#2b1701",
+                      "on-error": "#690005",
+                      "surface-container-highest": "#26364a",
+                      "primary": "#b9c7e4",
+                      "secondary": "#4edea3",
+                      "surface-container-low": "#0b1c30",
+                      "on-tertiary-fixed-variant": "#5d4124",
+                      "on-surface-variant": "#c5c6cd",
+                      "on-primary-fixed-variant": "#39475f",
+                      "on-primary-container": "#74829d",
+                      "tertiary": "#e7bf99"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px",
+                      "gutter": "24px",
+                      "stack-sm": "12px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "label-md": ["Hanken Grotesk"],
+                      "code-sm": ["JetBrains Mono"],
+                      "headline-md": ["Montserrat"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "headline-sm": ["Montserrat"],
+                      "display-lg": ["Montserrat"],
+                      "display-lg-mobile": ["Montserrat"],
+                      "body-md": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "code-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                      "headline-md": ["30px", {"lineHeight": "38px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(78, 222, 163, 0.3);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-blur {
+            backdrop-filter: blur(20px);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #031427; }
+        ::-webkit-scrollbar-thumb { background: #1b2b3f; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #26364a; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-white/10 shadow-2xl shadow-black/40">
+<div class="flex justify-between items-center w-full px-margin-desktop h-20 max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-md">
+<span class="text-headline-sm font-headline-sm font-bold tracking-tight text-on-surface dark:text-on-surface">FinAcademy</span>
+<div class="hidden md:flex gap-6 ml-8">
+<a class="text-secondary dark:text-secondary-fixed-dim font-bold border-b-2 border-secondary text-label-md font-label-md" href="#">Courses</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors text-label-md font-label-md" href="#">Pricing</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors text-label-md font-label-md" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container rounded-full px-4 py-2 border border-white/5 focus-within:border-secondary/50 transition-all">
+<span class="material-symbols-outlined text-on-surface-variant text-sm mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md text-on-surface placeholder:text-on-surface-variant/50 w-48" placeholder="Search markets..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-secondary transition-all text-label-md font-label-md">Login</button>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-full font-label-md text-label-md hover:scale-95 transition-transform duration-200">Sign Up</button>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-stack-lg px-margin-desktop max-w-container-max mx-auto">
+<!-- Header Section -->
+<header class="mb-stack-lg animate-in fade-in slide-in-from-bottom-4 duration-700">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-stack-sm">
+<div>
+<nav class="flex items-center gap-2 text-on-surface-variant mb-4 text-label-md font-label-md">
+<a class="hover:text-secondary" href="#">Library</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-secondary">Trading &amp; Markets</span>
+</nav>
+<h1 class="text-display-lg font-display-lg text-on-surface leading-none mb-2">Inversiones y Trading</h1>
+<p class="text-body-lg text-on-surface-variant max-w-2xl">Master institutional-grade market analysis and advanced trading strategies designed for the modern digital economy.</p>
+</div>
+<div class="flex items-center gap-stack-sm">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-background" data-alt="A professional male financial instructor in a tailored suit, looking confident and approachable, set against a blurred high-tech trading floor background with multiple screens displaying market charts and green data points, consistent with the tech-forward institutional style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEA310dlhNajuSO95xwvaiUkp1j4i2Zt7e8FaxqP2Lf-ue4tdM__TUW-WF5B9LATlJsRdoFku9ZPXKi5RNRFDh1vF_uzKDgQIzPXBisdax-cZEZmWqKbhF47cTkbBGktr_u042R9tveSwd-vpq42I2rdCI1DvizwAcl3Rl8flzqDDOmYWCHR28CmA3wxAh0vUUu0Mz0A0uLMPQwpai7sJVR2lYm0J6OBZ3643br36cq8IQANy4FtDKbqVmLXvH5QPiixnHfkjRNyg5"/>
+<img class="w-10 h-10 rounded-full border-2 border-background" data-alt="A professional female portfolio manager with a focused expression, wearing modern business attire, positioned in a high-end corporate office with soft cinematic lighting and a subtle digital overlay of stock market performance indicators." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy-ha_cMvtvHpIwppd3daAsFhQGeT3MVLU0iNtIdE6z8xSMykWxnnRHODIdpRE_aCx_iGgIICMKVWArIrRElBYubTNBfYe3t3QVzpQ8JD1iZnJsBdv_tHBY4A0O4jfVQIfZ9rp-jYuVshNALbWB7ivowZsWX6ZgD-bXEal_nED1uDLtdctrJZVhoJUvO4GO9NOtBFrpHfDP6UbXSBpLganF_4Tgz0dvHpWeTMhJYilr2WpxufoHpbQS_72CsQpYkLE7UZrs4ZAH4A7"/>
+<img class="w-10 h-10 rounded-full border-2 border-background" data-alt="A senior financial analyst with graying hair and a warm smile, wearing a professional charcoal sweater, in a contemporary library-style office with warm accent lighting and clean, architectural lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzrae5H_aJLL4QL8DvCNpvVeh3C7XhFnq1zFDpv50y0JSeLUtqXJgY4NFpDPn5NAZF3YHQlm9MuVOcTawGrN45pg0Ns3nL-QINNkEyNgXRnSeifjWhFWhOeLXSVoi19pYF7vlo3eWs8NZIjrd-nor-ZTtwitV3dsXK9QkCUohG3tP406zCI-zbO5s7xu_-no1l9t4VUY3nVulcaPx2VFFADzYXkagbUoKEeWtFq7MwZZUFAtS8dD8T2rzg4hgjaIjHdvZilmw_iev8"/>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Top-rated Instructors</span>
+</div>
+</div>
+</header>
+<div class="flex flex-col lg:flex-row gap-stack-lg">
+<!-- Sidebar Filters -->
+<aside class="w-full lg:w-72 space-y-stack-md shrink-0">
+<div class="glass-card p-6 rounded-xl">
+<div class="flex items-center justify-between mb-stack-sm">
+<h3 class="text-headline-sm font-headline-sm text-secondary">Filters</h3>
+<button class="text-on-surface-variant hover:text-secondary text-label-md">Clear All</button>
+</div>
+<!-- Category -->
+<div class="mb-stack-md">
+<label class="text-label-md font-label-md text-on-surface-variant uppercase tracking-widest mb-3 block">Sub-Category</label>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="rounded border-outline-variant bg-surface-container text-secondary focus:ring-secondary/30" type="checkbox"/>
+<span class="text-body-md group-hover:text-secondary transition-colors">Technical Analysis</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-outline-variant bg-surface-container text-secondary focus:ring-secondary/30" type="checkbox"/>
+<span class="text-body-md group-hover:text-secondary transition-colors">Crypto Assets</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-outline-variant bg-surface-container text-secondary focus:ring-secondary/30" type="checkbox"/>
+<span class="text-body-md group-hover:text-secondary transition-colors">Options Trading</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-outline-variant bg-surface-container text-secondary focus:ring-secondary/30" type="checkbox"/>
+<span class="text-body-md group-hover:text-secondary transition-colors">Market Psychology</span>
+</label>
+</div>
+</div>
+<!-- Difficulty -->
+<div class="mb-stack-md">
+<label class="text-label-md font-label-md text-on-surface-variant uppercase tracking-widest mb-3 block">Level</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full border border-secondary bg-secondary/10 text-secondary text-label-md">Beginner</button>
+<button class="px-4 py-2 rounded-full border border-white/10 hover:border-secondary/50 text-on-surface-variant text-label-md">Intermediate</button>
+<button class="px-4 py-2 rounded-full border border-white/10 hover:border-secondary/50 text-on-surface-variant text-label-md">Expert</button>
+</div>
+</div>
+<!-- Sorting -->
+<div>
+<label class="text-label-md font-label-md text-on-surface-variant uppercase tracking-widest mb-3 block">Sort By</label>
+<select class="w-full bg-surface-container-low border border-white/10 rounded-lg text-body-md p-3 focus:border-secondary outline-none">
+<option>Most Popular</option>
+<option>Newly Released</option>
+<option>Highest Rated</option>
+<option>Duration: Low to High</option>
+</select>
+</div>
+</div>
+<!-- Promo/Status Card -->
+<div class="bg-primary-container p-6 rounded-xl border border-secondary/20 relative overflow-hidden group">
+<div class="relative z-10">
+<h4 class="text-headline-sm font-headline-sm text-on-surface mb-2">Learning Streak</h4>
+<p class="text-body-md text-on-surface-variant mb-4">You've watched 4 videos this week. Keep it up!</p>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[80%] shadow-[0_0_12px_rgba(78,222,163,0.5)]"></div>
+</div>
+</div>
+<div class="absolute top-0 right-0 p-4 opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-[64px]" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+</div>
+</div>
+</aside>
+<!-- Video Grid Content -->
+<div class="flex-grow">
+<!-- Grid Search / Active Filter Feedback -->
+<div class="flex items-center justify-between mb-8">
+<p class="text-body-md text-on-surface-variant">Showing <span class="text-on-surface font-bold">24</span> professional modules</p>
+<div class="flex gap-2">
+<button class="p-2 hover:bg-surface-container rounded-lg transition-colors text-secondary">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<button class="p-2 hover:bg-surface-container rounded-lg transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">list</span>
+</button>
+</div>
+</div>
+<!-- Video Cards Bento-ish Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Card 1: In Progress -->
+<div class="glass-card rounded-xl overflow-hidden flex flex-col">
+<div class="relative aspect-video group cursor-pointer">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" data-alt="A detailed macro shot of a sleek digital trading terminal showing complex candlestick charts in shades of deep blue and vibrant neon green, reflecting a high-stakes professional environment with soft bokeh in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqMqWwIMPRteA48jcDr5hChfYFc9PBJnPHFz6jPmQLQ-0z4DWZcbeosaGzxxnJiucccV31_TImtwNMi-gOIVFkEtsgiR0Mb0_zdw3ACCRl7b9SGp0X2w3Wce03xhlgddH8oMcubJmS8OJu6oLf6EiZXudbbQD9sl7qml1V3n5VzxJjCENqSRM7Ne5fyX3IP4S1u8CHhtopM0sfhrP_0ciOZiy7E0Iz_3ZLTtidloh85Cs1-e5-NQmXXZy7WYavPJKf7mnYiTJt2zgH"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-[64px] text-secondary" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-black/80 px-2 py-1 rounded text-code-sm text-white backdrop-blur-md">
+                                24:15
+                            </div>
+<!-- Progress bar inside thumbnail -->
+<div class="absolute bottom-0 left-0 w-full h-1 bg-white/20">
+<div class="h-full bg-secondary w-[65%]"></div>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-0.5 bg-secondary/10 text-secondary text-[10px] uppercase font-bold tracking-tighter rounded border border-secondary/20">Advanced</span>
+<span class="text-on-surface-variant text-[12px]">Trading Psychology</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3 group-hover:text-secondary transition-colors line-clamp-2">Mastering Institutional Liquidity &amp; Order Flow</h3>
+<div class="mt-auto flex items-center justify-between border-t border-white/5 pt-4">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full" data-alt="A close-up portrait of a male finance instructor with sharp features and a crisp navy button-down shirt, presented in a minimalist studio setting with soft side lighting and a high-end professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBubnhPlaoGnXbIy8HUSZjea3VIbDw4KF_49-_upp6BHBDKqZWQt3HsIZS32Qzl15Vl1eCDB1OKFJoqB6AbUSC8CBYtwHhdLgqqIYtZ7tM8M2VEKV27wCETjTNsbMbv4k6cFLP5mBC-RD0GM6amOqXlKKrXQgTiTJygosQZGFJjE1xDpjbcyFs1sCHTqHS8L2KzJoUwe5atNwM2XiuQBROuCkgAgoPJ1GXcqjGXC92kQgLlj1LOMPTu531DRtfkCbgTKoY5xPRCAlT5"/>
+<span class="text-label-md font-label-md text-on-surface-variant">David Chen</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer">bookmark</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="glass-card rounded-xl overflow-hidden flex flex-col">
+<div class="relative aspect-video group cursor-pointer">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" data-alt="Abstract representation of blockchain technology with glowing interconnected nodes in a dark void, utilizing a palette of deep navy and bright emerald green, creating a sophisticated digital-first atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPNNCRwY5DeF6A3hYpeLtpCOzJK6mJoCNrI_-y8QkVO5UwAyqtqzG2ZxcsV3xRKnhaUzMlNLykkzZkXAzxhHB7fgIGsyGSyOY6zVMbtP8gPWMQ-SGF1vrDL2VJUadWpEU5O61bgo0z9wTxsm5uLO9_vJr7mdeF3sscz8H4fJaTifRqhGVpJTv8DpniB2S8v8F6WuZfod9bR11E3NPqUI9DpI9B61rJ2kM39es20kypLEB5gcA7lYYVRRzakudg_JYvULGV57GILvH7"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-[64px] text-secondary" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-black/80 px-2 py-1 rounded text-code-sm text-white backdrop-blur-md">
+                                48:02
+                            </div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant text-[10px] uppercase font-bold tracking-tighter rounded border border-white/10">Intermediate</span>
+<span class="text-on-surface-variant text-[12px]">Crypto Strategy</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3 line-clamp-2">Bitcoin Halving: Historical Analysis &amp; Future Forecasts</h3>
+<div class="mt-auto flex items-center justify-between border-t border-white/5 pt-4">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full" data-alt="A portrait of a female financial expert with an intelligent and friendly expression, wearing a tailored cream blazer, set against a blurred office backdrop with high-key lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqYufyQ2M7MBr2-qBTw1mdwjsXsIz2Viv85pZlc8ovGKnHIpY8WENfsKYpykeZNa6cJ4iwiNOWPUp_mppH9nqhzrNtiiQdXkC0bOE9h3urMBWvKvYp1qCXKq3y4bcUcvsHB70l1noCZVJmUEIq9eXWcIyAJCAAsfdjhBZDiPGelniU1KtqT4Ve3wE7RQ9mOUwcCyglfCKXtThQ5XmqoKymonvdsSRMBbl13AH2FF3-GCRjaXnDoRCBew9M1zwF5Sn1WOjOqvMyu0C9"/>
+<span class="text-label-md font-label-md text-on-surface-variant">Sarah Jenkins</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer">bookmark</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="glass-card rounded-xl overflow-hidden flex flex-col">
+<div class="relative aspect-video group cursor-pointer">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" data-alt="A minimalist architectural shot of a modern financial district at night, with glowing blue light streaks and sharp glass facades, reflecting a sense of precision, authority, and global connectivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaxoHh8mh6p37tZdNHXAuUQ3qSh4L6WoltTi1EquWRYfB7lRm_urETUsco0-eMJJ64JWdsV0pbggLpalh8P1OjKhqGo9xrjX36DJfvMTk10bllk0RayfMc5kVS2uMTItMltZwugQTr6i2NZ_Byd91jRzwzDgrS3TeYHV0It8u-r9MfUWrL8M7NfyQNmbK6dKwCVdJ0aNBos3SNHTQ_M9ZXpBD_4Xzl0hX2F-aaGiHEWClW9vkjtFfNMFwHDLd3BlGWkRO2qb4oqMWG"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-[64px] text-secondary" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-black/80 px-2 py-1 rounded text-code-sm text-white backdrop-blur-md">
+                                1:12:40
+                            </div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant text-[10px] uppercase font-bold tracking-tighter rounded border border-white/10">Beginner</span>
+<span class="text-on-surface-variant text-[12px]">Stock Selection</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3 line-clamp-2">Value Investing 101: Identifying Undervalued Assets</h3>
+<div class="mt-auto flex items-center justify-between border-t border-white/5 pt-4">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full" data-alt="A portrait of a male investment strategist in his late 40s, wearing a refined charcoal suit, with a confident and authoritative demeanor, photographed in a high-contrast corporate setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe2mcM7A77ZbXyq_3CSUoeqPva35UVfKXOr6wInFQQ4kkSOxanHPiS0NNzzS4pPmQXMwZlbSVi4AW75G8mknIPwr9SVOgHQsZAZ4NFO3H0T1zEJD92TcD0ixLmd7b-WYXm01WTKFLLZXexu8hwvE6qHi5jZ98NxfK7Kbfc2HaNZvNJr9R4BJb9jvjqliN3AxMTcKRSaGei7Mtx_oFwUdl3tTfhOT67IrUWrZdGYilAJ_8vZezD8bL0_da0gdq6w5pisbhTwia6Zszh"/>
+<span class="text-label-md font-label-md text-on-surface-variant">Robert Sterling</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer">bookmark</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="glass-card rounded-xl overflow-hidden flex flex-col">
+<div class="relative aspect-video group cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="A high-density data visualization display featuring multi-layered graphs and technical indicators in shades of emerald green and slate blue, emphasizing precision and institutional-grade analytics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbvyPIpooY5fzBMvT9VJzyEglRGlx4dtiDdTspXpvywXBf7WxtwKcpHLH-QTw099zSCtub99SviuiUL9i0ULQHRfN153gSYZyGTILnQybx47x-n6T_FjPICJnroa8XoUdLlENlB01WO696lmmI7gLXz6yFxr5-TRToZpGdBznBs30Z-ZHEZCZHwmDS-4V2ENOoyoNN7GW2RABlxjHv3fmBDTHQtTsc8W7sQJhgJSIcs0k8QBYgtSXjk85PNy5QhyXdKMUaEMh1m2_i"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-[64px] text-secondary" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-black/80 px-2 py-1 rounded text-code-sm text-white backdrop-blur-md">
+                                35:50
+                            </div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-0.5 bg-secondary/10 text-secondary text-[10px] uppercase font-bold tracking-tighter rounded border border-secondary/20">Advanced</span>
+<span class="text-on-surface-variant text-[12px]">Algorithmic Trading</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3 line-clamp-2">Python for Finance: Automating Trend Detection</h3>
+<div class="mt-auto flex items-center justify-between border-t border-white/5 pt-4">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full" data-alt="A professional female quant developer with glasses and a thoughtful expression, positioned against a dark wall with subtle architectural lighting, projecting a highly skilled and tech-savvy persona." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXd0WK_kehniVQGsMBuNB_fBUhMKF-o4ruNWSbhPRgdCRiwbWxYvWLSORArqQSHGMZyUVo5zxOHrXduFmodMjEijhF_8KnwPpjLsUzDuWZZVbPCM_aP_TsKyrD8RcyAzQqub0oLQCKEIjFhx2UUd4icxRSgZd9YwySgs0ZPgP-zl4WbRGgb0zasp8LM_4jxF_VrAQMNN8yVfQVXWw4SiNHP3DlVeR4QNP5UaH4Yibx82g-yu_yP3HnfjQTTaRgachLGpREuB8GBcvQ"/>
+<span class="text-label-md font-label-md text-on-surface-variant">Lydia Frost</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer">bookmark</span>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="glass-card rounded-xl overflow-hidden flex flex-col">
+<div class="relative aspect-video group cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="A close-up of a modern smartphone displaying a sophisticated crypto wallet interface with holographic security elements and vibrant green growth charts, set against a dark, tech-inspired background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZBNc4izzq2sSraMjWJPXJr2BoDB4BHnPWktg_yjD18ebbxvNuxnRCkFMefx5NBRx380ACGxyVXD1HRrqubOl86v6FRJFpvX_1WjWFxlNYTXGO3ar2mJB2G4LUN_9tJxD9djFa92jtp_bw62t3eG51NVNP8t8QH7r9hjSfcgp9H3BW0e1EM3kwhbVJkWYlMdthBFG5IwZfg97SlrtLgBxaAOpq8vdOsNGrsKOZj5NCkIbF6mldj4iEDslK3GhfLBrvJpR481nT-TiO"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all flex items-center justify-center opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-[64px] text-secondary" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-black/80 px-2 py-1 rounded text-code-sm text-white backdrop-blur-md">
+                                19:44
+                            </div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant text-[10px] uppercase font-bold tracking-tighter rounded border border-white/10">Intermediate</span>
+<span class="text-on-surface-variant text-[12px]">Risk Management</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3 line-clamp-2">Risk/Reward Mastery: Protecting Your Portfolio</h3>
+<div class="mt-auto flex items-center justify-between border-t border-white/5 pt-4">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full" data-alt="A sharp portrait of a male risk management expert in a clean white shirt and dark vest, presented in a modern office with cinematic depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbRSCYTrvYC_ZdtCBDMuuwcg--8CWR7IOMNOTUCiq5VXMHcu19YYwAmn10uvpYEf3saKUGGf6NGNWyAfAHsra-wzJGY5hrBr3Adzdnbk7wqfaEOqq9gZ1pkyDa-pBAjDPpeV_2fSa6UtdXVjtkH5NydT9Y4936YMN2cpE88Wtikf2oEg6BR9SNEXg_RydwVbMBh2HEVOuaY4nxXkasMoUt1_Gd76sarRFbO3YXixyEm-gFLqjDUk07Q8xYETmyqY7hPM47vWz2_APN"/>
+<span class="text-label-md font-label-md text-on-surface-variant">David Chen</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer">bookmark</span>
+</div>
+</div>
+</div>
+<!-- Card 6: Locked/Premium -->
+<div class="glass-card rounded-xl overflow-hidden flex flex-col opacity-90 relative">
+<div class="absolute top-4 left-4 z-20 bg-tertiary text-on-tertiary-fixed px-3 py-1 rounded-full text-label-md font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">lock</span>
+                            Premium Only
+                        </div>
+<div class="relative aspect-video group cursor-pointer filter blur-[2px]">
+<img class="w-full h-full object-cover" data-alt="A conceptual image representing high-frequency trading with streaks of light passing through glass prisms, creating a dynamic sense of speed and complexity within a deep navy space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ6sFhJyIwRHHTl7rYwIktDooFVimw4WKtt9QKUyop7gjcQmJ8vLB3YO0XqIlGyDA0SUwROTlVDcbzUhgR39UFAuoSMSHzjzSiws05c7bQA6EVShyYAfXltAB2JnkAVFAB4MX2Np_lwMm2vOgsPzlCT_hj3yaHSLeJ7fEG0e91091f0n-NW80pHKN9K_CcnCTV5zqHTDvmip4Ko12PsFR7740VNBSb6ne6G-cDynPlgbr_C0XqaULK9l5HZyMM3RuqBdSLMPSHf4VI"/>
+</div>
+<div class="p-6 flex flex-col flex-grow filter blur-[1px]">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant text-[10px] uppercase font-bold tracking-tighter rounded border border-white/10">Expert</span>
+<span class="text-on-surface-variant text-[12px]">Quant Strategies</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-3 line-clamp-2">HFT Algorithms and Latency Optimization</h3>
+<div class="mt-auto flex items-center justify-between border-t border-white/5 pt-4">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full" data-alt="Portrait of a seasoned financial technology expert with graying hair and an intelligent, authoritative look, in a corporate office environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMeJoYKpIa5S1zDvTJGcI2bwxQRSu8ngC1nTUUZbtvS5IM6dlgh9Bcn3LHjjotvGbxGrznbLS_95Y1Tanv4W8xuxEE63z0nNjc9bg5dNhJoPuq3tq7SJI7em1_HUAAJb-qOOxxIdQHK8e47qR6Cu5zVtJEipTCWJAEpYojlvoABKqw5nOxv5f63vwo4ipCMHQZZTKVuR3glspS5fp4ZqPQEgu2bDhG8Kxft_mtmiOm-n8TffORfu1Xq9s1mjw1w24GGylqStyBpMCR"/>
+<span class="text-label-md font-label-md text-on-surface-variant">Robert Sterling</span>
+</div>
+</div>
+</div>
+<!-- Overlay CTA for locked content -->
+<div class="absolute inset-0 bg-background/40 backdrop-blur-sm z-30 flex items-center justify-center p-8 text-center">
+<div>
+<h4 class="text-headline-sm font-headline-sm mb-4">Advance your skills</h4>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-full font-label-md hover:scale-105 transition-transform">Upgrade to Pro</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-stack-lg flex items-center justify-center gap-2">
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-secondary text-on-secondary font-bold">1</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant">2</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant">3</button>
+<span class="text-on-surface-variant mx-2">...</span>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant">8</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full relative border-t border-white/5 bg-surface-container-lowest mt-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="space-y-4">
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-on-surface">FinAcademy</span>
+<p class="text-body-md text-on-surface-variant">© 2024 FinAcademy. All rights reserved. Institutional grade education for the modern investor.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-label-md font-label-md text-secondary uppercase tracking-widest">Platform</h4>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-all underline decoration-secondary text-body-md" href="#">Courses</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-all underline decoration-secondary text-body-md" href="#">Pricing</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-all underline decoration-secondary text-body-md" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-label-md font-label-md text-secondary uppercase tracking-widest">Legal</h4>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-all underline decoration-secondary text-body-md" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-all underline decoration-secondary text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-all underline decoration-secondary text-body-md" href="#">Help Center</a>
+</div>
+<div class="space-y-4">
+<h4 class="text-label-md font-label-md text-secondary uppercase tracking-widest">Connect</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-secondary/20 transition-all" href="#">
+<span class="material-symbols-outlined text-secondary">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-secondary/20 transition-all" href="#">
+<span class="material-symbols-outlined text-secondary">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-secondary/20 transition-all" href="#">
+<span class="material-symbols-outlined text-secondary">chat</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle interaction script
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousedown', () => {
+                card.classList.add('scale-95');
+            });
+            card.addEventListener('mouseup', () => {
+                card.classList.remove('scale-95');
+            });
+            card.addEventListener('mouseleave', () => {
+                card.classList.remove('scale-95');
+            });
+        });
+
+        // Search bar interaction
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput?.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('w-64');
+        });
+        searchInput?.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('w-64');
+        });
+    </script>
+</body></html>

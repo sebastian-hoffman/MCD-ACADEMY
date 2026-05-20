@@ -1,0 +1,242 @@
+MCD Academy
+Organización temática + estructura de contenidos + primeros guiones
+La lógica de MCD Academy no debería ser solamente “explicar Bitcoin”. La clave es acompañar emocional e intelectualmente a una persona que probablemente todavía está insegura, confundida o siente que llegó tarde.
+Por eso los contenidos conviene organizarlos en recorridos. No solo por temas técnicos.
+La sensación tiene que ser: “Entiendo más. Tengo menos miedo. Sé qué estoy haciendo. Puedo tomar decisiones con más tranquilidad.”
+
+PROPUESTA DE ORGANIZACIÓN TEMÁTICA
+1. PRIMEROS PASOS EN BITCOIN
+Objetivo: bajar barreras de entrada y explicar conceptos básicos.
+Contenidos:
+	•	La democratización del BTC. Educación + tecnología.
+	•	Bitcoin y la tecnología blockchain.
+	•	Qué es realmente una reserva de valor.
+	•	El sistema monetario que tenemos: cómo funciona realmente.
+Tono: Simple, accesible, cero tecnicismo innecesario.
+Sensación buscada: “No necesito ser experto para empezar.”
+
+2. MENTALIDAD DE LARGO PLAZO
+Objetivo: enseñar a pensar como inversor y no como especulador.
+Contenidos:
+	•	Volatilidad vs. riesgo: la distinción fundamental.
+	•	Las reacciones emocionales al precio: errores típicos.
+	•	Ciclos históricos de Bitcoin y modelos de análisis.
+	•	El método matemático Power Law.
+Tono: Sereno, racional, con seguridad.
+Sensación buscada: “No tengo que reaccionar a cada movimiento del mercado.”
+
+3. EDUCACIÓN FINANCIERA Y TOMA DE DECISIONES
+Objetivo: explicar que invertir no es apostar.
+Contenidos:
+	•	La educación financiera como base para invertir bien.
+	•	Volatilidad vs. riesgo.
+	•	Las emociones del inversor.
+Tono: Didáctico y maduro.
+Sensación buscada: “Entender es más importante que adivinar.”
+
+4. BITCOIN EN EL MUNDO REAL
+Objetivo: mostrar que Bitcoin ya forma parte de una conversación global.
+Contenidos:
+	•	Adopción institucional: dónde estamos hoy.
+	•	Bitcoin como reserva de valor.
+	•	Transformación del sistema monetario.
+Tono: Más documental.
+Sensación buscada: “Esto ya no es algo marginal.”
+
+5. MODELOS Y HERRAMIENTAS DE ANÁLISIS
+Objetivo: enseñar herramientas sin vender certezas.
+Contenidos:
+	•	Power Law.
+	•	Ciclos históricos.
+	•	Modelos descriptivos.
+Tono: Sobrio.
+Sensación buscada: “Existen formas racionales de analizar el mercado.”
+
+ESTILO GENERAL DE LOS VIDEOS
+Duración
+Entre 60 y 90 segundos.
+Formato
+Persona hablando a cámara. Con apoyo de:
+	•	gráficos simples
+	•	palabras clave
+	•	placas cortas
+	•	datos puntuales
+	•	imágenes de contexto
+Tono
+	•	Cercano.
+	•	Seguro.
+	•	Inteligente.
+	•	Sin promesas mágicas.
+	•	Sin euforia.
+	•	Sin lenguaje trader.
+La persona tiene que transmitir: “Esto es importante. Y lo estamos explicando de forma simple.”
+
+GUIONES
+VIDEO 1
+¿Por qué existe MCD Academy?
+Duración estimada: 1 minuto 15 segundos
+GUION:
+“Durante mucho tiempo, invertir fue algo reservado para pocos.
+Los que tenían información. Los que tenían asesores. Los que ya venían del mundo financiero.
+Y mucha gente quedó afuera pensando que invertir era algo complejo… o directamente imposible.
+Con Bitcoin pasó algo parecido.
+Aunque técnicamente cualquiera puede comprar Bitcoin, la realidad es que muchísimas personas todavía sienten que no entienden suficiente como para empezar.
+Y eso es lógico.
+Porque cuando uno no entiende bien dónde está poniendo su dinero… aparece el miedo.
+Por eso creamos MCD Academy.
+Para explicar Bitcoin de manera clara. Sin humo. Sin promesas mágicas.
+Para ayudarte a entender qué estás haciendo, cómo funciona este nuevo sistema monetario y cómo pensar una inversión con visión de largo plazo.
+Porque cuanto más entendés… mejores decisiones podés tomar.
+Y esa tranquilidad vale muchísimo.”
+REFUERZOS VISUALES:
+	•	“Invertir no debería ser solo para expertos.”
+	•	“Educación + tecnología.”
+	•	“Entender antes de invertir.”
+
+VIDEO 2
+Volatilidad no es lo mismo que riesgo
+Duración estimada: 1 minuto 20 segundos
+GUION:
+“Una de las confusiones más comunes al invertir… es pensar que volatilidad y riesgo son lo mismo.
+Y no lo son.
+La volatilidad es simplemente movimiento de precio. Sube. Baja. Se mueve.
+Pero riesgo real… es otra cosa.
+Riesgo es la posibilidad de perder valor de forma permanente.
+Por ejemplo: una moneda puede verse estable durante años… mientras pierde poder de compra silenciosamente.
+Eso también es riesgo.
+Bitcoin tiene alta volatilidad. Eso es cierto.
+Pero también tiene características que muchos inversores consideran muy fuertes a largo plazo:
+escasez limitada, emisión predecible, descentralización, y una red que funciona hace más de 15 años sin interrupciones.
+Entonces la pregunta importante no es solamente: ‘¿Cuánto se mueve el precio?’
+La verdadera pregunta es: ‘¿Qué probabilidad tiene este activo de seguir existiendo y manteniendo valor dentro de diez años?’
+Porque invertir bien muchas veces significa aprender a mirar más allá del ruido del corto plazo.”
+REFUERZOS VISUALES:
+	•	“Volatilidad ≠ Riesgo”
+	•	“Ruido de corto plazo vs visión de largo plazo”
+	•	“¿Qué puede pasar en 10 años?”
+
+VIDEO 3
+El peor enemigo del inversor
+Duración estimada: 1 minuto 20 segundos
+GUION:
+“Hay una frase muy conocida en los mercados:
+‘El peor enemigo del inversor… suele ser él mismo.’
+Y en Bitcoin eso se ve muchísimo.
+Muchas personas compran cuando el precio ya subió muchísimo… por miedo a quedarse afuera.
+Y después venden en una caída… por miedo.
+El problema no siempre es el activo. Muchas veces el problema es la reacción emocional frente al activo.
+Por eso es tan importante tener una estrategia antes de invertir.
+Entender: por qué estás invirtiendo, qué horizonte tenés, y cuánto tiempo estás dispuesto a sostener esa decisión.
+Porque cuando llega la volatilidad… si no hay convicción, aparece el pánico.
+Y ahí es donde mucha gente toma las peores decisiones.
+En MCD creemos que invertir no es reaccionar a cada movimiento del mercado.
+Es tener una visión. Un plan. Y sostenerlo con información y criterio.”
+REFUERZOS VISUALES:
+	•	“Comprar por euforia.”
+	•	“Vender por miedo.”
+	•	“La estrategia se define con la cabeza fría.”
+
+VIDEO 4
+Qué es una reserva de valor
+Duración estimada: 1 minuto 15 segundos
+GUION:
+“Desde hace miles de años, las personas buscan una forma de guardar el valor de su trabajo en el tiempo.
+Por eso existieron activos como el oro.
+Una reserva de valor es, básicamente, algo que mantiene poder de compra a lo largo del tiempo.
+Y para lograrlo tiene que cumplir ciertas condiciones.
+Tiene que ser escaso. Durable. Difícil de falsificar. Fácil de transportar. Y divisible.
+Durante siglos, el oro fue probablemente la mejor reserva de valor que existió.
+Pero Bitcoin aparece con características muy particulares.
+Por ejemplo: solo van a existir 21 millones. No se puede imprimir más. No depende de un gobierno. Y puede transferirse a cualquier parte del mundo en minutos.
+Por eso muchas personas lo consideran una nueva forma de reserva de valor digital.
+No porque el precio suba todos los días.
+Sino porque su diseño busca conservar valor en el largo plazo.”
+REFUERZOS VISUALES:
+	•	“21 millones.”
+	•	“Escasez verificable.”
+	•	“Reserva de valor digital.”
+
+VIDEO 5
+El sistema monetario actual
+Duración estimada: 1 minuto 30 segundos
+GUION:
+“La mayoría de las personas trabaja, ahorra… y deja ese ahorro en moneda tradicional pensando que está completamente segura.
+Pero hay algo importante que pocas veces se explica.
+El dinero actual puede emitirse prácticamente sin límite.
+Desde que el mundo abandonó el patrón oro, las monedas dependen de los bancos centrales y de las decisiones de los gobiernos.
+Y eso significa que, con el tiempo, la cantidad de dinero en circulación aumenta constantemente.
+¿Cuál es la consecuencia?
+Que el dinero pierde poder de compra.
+No hace falta una crisis extrema para verlo.
+Alcanza con comparar cuánto costaban las cosas hace diez años.
+Por eso hoy muchas personas empiezan a preguntarse:
+¿Dónde puedo guardar valor a largo plazo?
+Y ahí es donde Bitcoin empieza a entrar en la conversación.
+Porque fue diseñado justamente al revés:
+con emisión limitada, reglas transparentes, y una oferta que no puede modificarse arbitrariamente.
+Entender cómo funciona el sistema monetario actual… ayuda muchísimo a entender por qué Bitcoin existe.”
+REFUERZOS VISUALES:
+	•	“El dinero fiat pierde poder de compra.”
+	•	“Emisión ilimitada vs escasez.”
+	•	“¿Dónde guardar valor?”
+
+VIDEO 6
+¿Bitcoin ya es institucional?
+Duración estimada: 1 minuto 15 segundos
+GUION:
+“Hace algunos años, Bitcoin era visto como algo marginal.
+Algo de nicho. Algo para fanáticos de internet.
+Hoy la conversación cambió muchísimo.
+Fondos gigantes como BlackRock o Fidelity ya ofrecen productos vinculados a Bitcoin.
+Empresas públicas lo incorporaron a sus balances.
+Y distintos gobiernos y bancos centrales empezaron a estudiarlo o tomar exposición.
+Esto no significa que Bitcoin esté libre de volatilidad. Ni que no tenga riesgos.
+Pero sí muestra algo importante:
+ya no estamos hablando de un experimento desconocido.
+Estamos hablando de un activo que empezó a entrar en la conversación financiera global.
+Y probablemente una de las preguntas más interesantes hoy no sea: ‘¿Bitcoin existe?’
+Sino: ‘¿Qué pasa si el mundo sigue adoptándolo durante los próximos diez años?’”
+REFUERZOS VISUALES:
+	•	Logos institucionales.
+	•	ETFs spot.
+	•	“La adopción ya empezó.”
+
+VIDEO 7
+Qué es blockchain y por qué importa
+Duración estimada: 1 minuto 30 segundos
+GUION:
+“Antes de Bitcoin existía un problema tecnológico muy difícil de resolver.
+Cómo lograr que miles de computadoras en distintas partes del mundo pudieran ponerse de acuerdo… sin depender de una autoridad central.
+Bitcoin resolvió ese problema usando una tecnología llamada blockchain.
+La blockchain funciona como un libro contable público y distribuido.
+En lugar de que un banco tenga el registro de todo… miles de computadoras mantienen una copia idéntica de la información.
+Cada transacción queda registrada en bloques conectados entre sí mediante criptografía.
+Y una vez que esa información entra en la cadena… es extremadamente difícil modificarla.
+Eso permite crear un sistema transparente, seguro, y descentralizado.
+Por eso Bitcoin no es solamente un activo digital.
+También es una innovación tecnológica enorme.
+De hecho, mucha gente compara el impacto potencial de blockchain con lo que fue internet en los años noventa.”
+REFUERZOS VISUALES:
+	•	“Blockchain = libro contable distribuido”
+	•	“Descentralización”
+	•	“Transparencia + seguridad”
+
+VIDEO 8
+Pensar Bitcoin a largo plazo
+Duración estimada: 1 minuto 15 segundos
+GUION:
+“Uno de los errores más comunes al mirar Bitcoin… es observarlo solamente en periodos muy cortos.
+Una semana. Un mes. Tres meses.
+Pero Bitcoin históricamente se movió en ciclos largos.
+Con momentos de mucha suba. Y también con caídas fuertes.
+Por eso muchos inversores serios intentan analizar el activo con horizonte de años y no de días.
+Existen incluso modelos matemáticos que estudian el comportamiento histórico de Bitcoin.
+Uno de ellos es el Power Law.
+Estos modelos no predicen el futuro. Y es importante entender eso.
+Pero sí ayudan a contextualizar dónde estamos dentro de un proceso más amplio.
+Porque cuando uno mira solamente el precio del día… termina reaccionando emocionalmente.
+Y cuando mira procesos largos… empieza a entender mejor el activo.”
+REFUERZOS VISUALES:
+	•	Ciclos históricos.
+	•	Curva Power Law.
+	•	“Contexto > ruido diario.”

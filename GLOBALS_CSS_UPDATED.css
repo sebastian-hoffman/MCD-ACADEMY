@@ -1,0 +1,525 @@
+/* 
+  ARCHIVO CSS ACTUALIZADO: globals.css
+  
+  Versión: Post-Redesign (alineado con MyCryptoDreams branding)
+  
+  CAMBIOS PRINCIPALES:
+  1. Paleta neutral: beige → off-white (--paper, --line)
+  2. Header: beige → blanco puro (--bg-header)
+  3. Nuevos colores: azul marino, verde, ámbar (funcionales)
+  4. Tipografía: Lora → IBM Plex Sans (en layout.tsx, no aquí)
+  5. Fondos: remover gradients, simplificar
+  6. Utility classes: agregar .card-base, .button-primary, etc.
+*/
+
+@import "tailwindcss";
+
+:root {
+  /* ============================================
+     PRIMARIOS - Base y Fondo
+     ============================================ */
+  
+  --paper: #fafaf9;              /* Off-white neutral - fondo principal */
+  --paper-deep: #f3f3f2;         /* Gris muy claro - fondo secundario */
+  --bg-header: #ffffff;          /* Blanco puro - header */
+
+  /* ============================================
+     TEXTO - Lectura
+     ============================================ */
+  
+  --ink-strong: #0f172a;         /* Casi negro - texto principal (mayor contraste) */
+  --ink-soft: #475569;           /* Gris-azul - texto secundario */
+
+  /* ============================================
+     BORDES Y LÍNEAS
+     ============================================ */
+  
+  --line: #e2e8f0;               /* Gris neutral - bordes sutiles */
+  --line-strong: #cbd5e1;        /* Gris más visible - bordes importantes */
+
+  /* ============================================
+     ACCIONES Y CTA
+     ============================================ */
+  
+  --cta: #0468bf;                /* Azul fuerte - botones, links principales */
+  --cta-hover: #0352a0;          /* Azul más oscuro - hover state */
+
+  /* ============================================
+     COLORES CORPORATIVOS (Nuevos)
+     ============================================ */
+  
+  --primary-dark: #003d8f;       /* Azul marino - énfasis, gradientes */
+  --primary-light: #e3f2fd;      /* Azul muy claro - fondos, hover backgrounds */
+
+  /* ============================================
+     COLORES FUNCIONALES (Nuevos)
+     ============================================ */
+  
+  --success: #10b981;            /* Verde - éxito, logros, certificados */
+  --success-light: #d1fae5;      /* Verde claro - fondo success */
+  
+  --warning: #f59e0b;            /* Ámbar - advertencia, atención */
+  --warning-light: #fef3c7;      /* Ámbar claro - fondo warning */
+  
+  --error: #ef4444;              /* Rojo - error, crítico */
+  --error-light: #fee2e2;        /* Rojo claro - fondo error */
+
+  /* ============================================
+     ACCENTO TERRA (Mantener para opcionales)
+     ============================================ */
+  
+  --accent: #c77700;             /* Naranja terra - badges, énfasis opcional */
+
+  /* ============================================
+     SOMBRAS - Profundidad
+     ============================================ */
+  
+  --shadow: rgba(15, 23, 42, 0.1);      /* Sombra estándar - más visible que antes */
+  --shadow-sm: rgba(15, 23, 42, 0.05);  /* Sombra sutil */
+  --shadow-lg: rgba(15, 23, 42, 0.15);  /* Sombra profunda */
+}
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink-strong);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-display);
+  --font-display: var(--font-display);
+}
+
+/* ============================================
+   RESET GLOBAL
+   ============================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ============================================
+   BODY - Base
+   ============================================ */
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink-strong);
+  font-family: var(--font-body), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   TIPOGRAFÍA - Display & Heading
+   ============================================ */
+
+.font-display {
+  font-family: var(--font-display), "Trebuchet MS", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  margin: 0;
+}
+
+h1 {
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 3.75rem;
+  }
+}
+
+h2 {
+  font-size: 1.875rem;
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+p {
+  margin: 0;
+}
+
+/* ============================================
+   UTILITY CLASSES - Componentes Reutilizables
+   ============================================ */
+
+/* Card Base */
+.card-base {
+  @apply rounded-lg border border-[var(--line)] 
+    bg-white p-4 transition-all duration-200
+    shadow-[0_1px_3px_var(--shadow-sm)];
+}
+
+.card-hover {
+  @apply hover:border-[var(--cta)] 
+    hover:shadow-[0_4px_12px_var(--shadow)] 
+    hover:scale-105;
+}
+
+.card-large {
+  @apply rounded-3xl border border-[var(--line)] 
+    bg-white p-6 shadow-[0_2px_8px_var(--shadow)];
+}
+
+.card-interactive {
+  @apply cursor-pointer transition-all duration-200;
+}
+
+.card-locked {
+  @apply opacity-75 pointer-events-none;
+}
+
+/* Buttons */
+.button-primary {
+  @apply rounded-full bg-[var(--cta)] px-6 py-3 
+    text-sm font-semibold text-white 
+    transition-all duration-200
+    hover:bg-[var(--cta-hover)]
+    active:scale-95
+    focus:outline-none focus:ring-2 focus:ring-[var(--cta)] focus:ring-offset-2;
+}
+
+.button-secondary {
+  @apply rounded-full border-2 border-[var(--line-strong)] 
+    bg-white px-6 py-3 
+    text-sm font-semibold text-[var(--ink-strong)]
+    transition-all duration-200
+    hover:border-[var(--cta)] hover:text-[var(--cta)]
+    active:scale-95
+    focus:outline-none focus:ring-2 focus:ring-[var(--cta)] focus:ring-offset-2;
+}
+
+.button-success {
+  @apply rounded-full bg-[var(--success)] px-6 py-3 
+    text-sm font-semibold text-white 
+    transition-all duration-200
+    hover:bg-[var(--success)]/90
+    active:scale-95;
+}
+
+.button-small {
+  @apply px-4 py-2 text-xs font-semibold;
+}
+
+/* Links */
+.link-primary {
+  @apply text-[var(--cta)] hover:text-[var(--cta-hover)] 
+    transition-colors duration-200 font-medium;
+}
+
+.link-secondary {
+  @apply text-[var(--ink-soft)] hover:text-[var(--ink-strong)] 
+    transition-colors duration-200;
+}
+
+/* Text Labels */
+.label-primary {
+  @apply text-xs font-semibold uppercase tracking-[0.12em] 
+    text-[var(--ink-soft)];
+}
+
+.label-accent {
+  @apply text-xs font-semibold uppercase tracking-[0.12em] 
+    text-[var(--accent)];
+}
+
+.label-success {
+  @apply text-xs font-semibold uppercase tracking-[0.12em] 
+    text-[var(--success)];
+}
+
+/* Badges */
+.badge-base {
+  @apply inline-flex items-center rounded-full 
+    px-3 py-1 text-xs font-semibold uppercase 
+    tracking-[0.08em];
+}
+
+.badge-neutral {
+  @apply badge-base bg-[var(--paper)] 
+    text-[var(--ink-soft)] border border-[var(--line)];
+}
+
+.badge-primary {
+  @apply badge-base bg-[var(--primary-light)] 
+    text-[var(--primary-dark)] border border-[var(--cta)];
+}
+
+.badge-success {
+  @apply badge-base bg-[var(--success-light)] 
+    text-[var(--success)] border border-[var(--success)];
+}
+
+.badge-warning {
+  @apply badge-base bg-[var(--warning-light)] 
+    text-[var(--warning)] border border-[var(--warning)];
+}
+
+.badge-error {
+  @apply badge-base bg-[var(--error-light)] 
+    text-[var(--error)] border border-[var(--error)];
+}
+
+/* Gradients */
+.gradient-accent {
+  @apply bg-gradient-to-r from-[var(--primary-dark)] 
+    to-[var(--cta)] bg-clip-text text-transparent;
+}
+
+.gradient-secondary {
+  @apply bg-gradient-to-r from-[var(--cta)] 
+    to-[var(--primary-dark)] bg-clip-text text-transparent;
+}
+
+/* Section Base */
+.section-base {
+  @apply mx-auto max-w-6xl px-4 py-12 md:px-6 md:py-24;
+}
+
+.section-compact {
+  @apply mx-auto max-w-6xl px-4 py-8 md:px-6 md:py-12;
+}
+
+/* Grid Base */
+.grid-cards {
+  @apply grid gap-4 md:grid-cols-2 lg:grid-cols-3;
+}
+
+.grid-features {
+  @apply grid gap-6 md:grid-cols-2 lg:grid-cols-3;
+}
+
+/* States */
+.disabled {
+  @apply opacity-50 cursor-not-allowed pointer-events-none;
+}
+
+.loading {
+  @apply animate-pulse;
+}
+
+.focus-visible:focus {
+  @apply outline-none ring-2 ring-[var(--cta)] ring-offset-2;
+}
+
+/* ============================================
+   COMPONENTES ESPECÍFICOS
+   ============================================ */
+
+/* Lesson Card */
+.lesson-card {
+  @apply card-base rounded-xl border-2 
+    transition-all duration-200;
+}
+
+.lesson-card:not(.lesson-locked) {
+  @apply border-[var(--primary-light)] 
+    hover:border-[var(--cta)] 
+    hover:shadow-[0_4px_12px_var(--shadow)];
+}
+
+.lesson-card.lesson-locked {
+  @apply border-[var(--line)] 
+    bg-[var(--paper)] opacity-75;
+}
+
+.lesson-icon {
+  @apply text-lg;
+}
+
+/* Data Card */
+.data-card {
+  @apply card-large 
+    transition-all duration-200
+    hover:shadow-[0_8px_16px_var(--shadow)];
+}
+
+.data-card-value {
+  @apply text-3xl font-bold text-[var(--primary-dark)];
+}
+
+.data-card-label {
+  @apply font-display font-bold text-[var(--ink-strong)];
+}
+
+.data-card-description {
+  @apply text-sm text-[var(--ink-soft)];
+}
+
+/* Feature Card */
+.feature-card {
+  @apply card-large 
+    transition-all duration-200
+    hover:shadow-[0_8px_16px_var(--shadow)]
+    hover:border-[var(--cta)];
+}
+
+.feature-icon {
+  @apply text-3xl;
+}
+
+.feature-highlight {
+  @apply border-[var(--cta)] bg-[var(--primary-light)];
+}
+
+/* Timeline */
+.timeline-step {
+  @apply flex h-12 w-12 items-center justify-center 
+    rounded-full bg-[var(--primary-dark)] 
+    text-lg font-bold text-white;
+}
+
+.timeline-line {
+  @apply h-12 w-1 bg-[var(--line-strong)];
+}
+
+/* Stats Grid */
+.stats-grid {
+  @apply grid gap-4 md:grid-cols-2 lg:grid-cols-4;
+}
+
+.stat-item {
+  @apply card-base;
+}
+
+.stat-value {
+  @apply text-2xl font-bold text-[var(--primary-dark)];
+}
+
+.stat-label {
+  @apply text-sm text-[var(--ink-soft)];
+}
+
+/* ============================================
+   FORM ELEMENTS
+   ============================================ */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+  @apply w-full rounded-lg border border-[var(--line)]
+    bg-white px-4 py-2 
+    text-[var(--ink-strong)]
+    transition-all duration-200
+    focus:outline-none focus:ring-2 focus:ring-[var(--cta)] 
+    focus:border-[var(--cta)];
+}
+
+textarea {
+  @apply resize-vertical;
+}
+
+label {
+  @apply block text-sm font-semibold text-[var(--ink-strong)] mb-2;
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================ */
+
+@media (max-width: 640px) {
+  h1 {
+    font-size: 1.875rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .grid-cards {
+    @apply grid-cols-1;
+  }
+
+  .grid-features {
+    @apply grid-cols-1;
+  }
+
+  .stats-grid {
+    @apply grid-cols-2;
+  }
+}
+
+/* ============================================
+   ANIMATION & TRANSITIONS
+   ============================================ */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-in-out;
+}
+
+/* ============================================
+   DARK MODE SUPPORT (Opcional)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f172a;
+    --paper-deep: #1e293b;
+    --bg-header: #1a202c;
+    --ink-strong: #f1f5f9;
+    --ink-soft: #cbd5e1;
+    --line: #334155;
+    --line-strong: #475569;
+  }
+
+  .card-base,
+  .card-large {
+    @apply bg-[#1a202c];
+  }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none;
+  }
+}
